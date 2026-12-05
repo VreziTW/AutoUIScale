@@ -1,7 +1,9 @@
 ## Interface: 120105, 50504, 11509, 16001
+
 ## Title: Auto UIScale
-## Notes: Automatically sets UI scale based on screen resolution.
+## Notes: Automatically sets the UI scale based on your screen resolution.
+## Notes-frFR: Règle automatiquement l'échelle de l'interface selon la résolution de l'écran.
 ## Author: VreziTW
-## Version: 1.6
+## Version: 1.6.1
 
 AutoUIScale.lua

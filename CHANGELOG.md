@@ -1,27 +1,34 @@
-## Version 1.6 [14-11-2026]
+# Changelog
 
-Update file for Retails 10.1.5 and Forever
+## 1.6.1 - 2026-12-05
 
-## Version 1.5.5 [13-08-2026]
+- Fixed the display size event name, so the UI scale is now also recalculated when the resolution changes in game
+- Code and repository cleanup
 
-Update file for Retails 10.1.0
+## 1.6 - 2026-11-14
 
-## Version 1.5 [16-06-2026]
+- Interface update for Retail 10.1.5 and Forever
 
-Update file for Retails 10.0.7
+## 1.5.5 - 2026-08-13
 
-## Version 1.4 [21-04-2026]
+- Interface update for Retail 10.1.0
 
-Update file for Mists of Pandaria Classic 5.5.4
+## 1.5 - 2026-06-16
 
-## Version 1.2 [21-04-2026]
+- Interface update for Retail 10.0.7
 
-Update file for midnight 10.0.5
+## 1.4 - 2026-04-21
 
-## Version 1.1 [10-04-2026]
+- Interface update for Mists of Pandaria Classic 5.5.4
 
-Update file for midnight 10.0.1
+## 1.2 - 2026-04-21
 
-## Version 1.0 [08-04-2026]
+- Interface update for Midnight 10.0.5
 
-Update file for it work in midnight but maybe not in Mist, classic and TBC
+## 1.1 - 2026-04-10
+
+- Interface update for Midnight 10.0.1
+
+## 1.0 - 2026-04-08
+
+- Fixes for Midnight (may not work on Mists, Classic and TBC)

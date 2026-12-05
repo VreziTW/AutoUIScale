@@ -1,5 +1,5 @@
 local function SetUIScale()
-    local width, height = GetPhysicalScreenSize()
+    local _, height = GetPhysicalScreenSize()
 
     if height <= 1200 then
         UIParent:SetScale(0.71111111111) -- 1080p
@@ -8,8 +8,8 @@ local function SetUIScale()
     end
 end
 
--- Register the event for player login
+-- Apply the scale at login and whenever the display size changes
 local frame = CreateFrame("Frame")
 frame:RegisterEvent("PLAYER_LOGIN")
-frame:RegisterEvent("Display_Size_CHANGED")
+frame:RegisterEvent("DISPLAY_SIZE_CHANGED")
 frame:SetScript("OnEvent", SetUIScale)
